@@ -1,159 +1,102 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Neeral Bhalgat — UC Berkeley CS180 Project 0">
-  <title>CS180 Project 0 · Neeral Bhalgat</title>
-  <link rel="stylesheet" href="./style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#164c3c">
+<title>Neeral Bhalgat | Personalized AI, HCI &amp; Classical AI</title>
+<meta name="description" content="Neeral Bhalgat studies personalized AI at the intersection of human-computer interaction and classical AI: user modeling, inference under uncertainty, and sequential decision-making.">
+<meta property="og:title" content="Neeral Bhalgat | Personalized AI, HCI &amp; Classical AI">
+<meta property="og:description" content="UC Berkeley · Personalization, human-computer interaction, and classical AI.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
 </head>
 <body>
-  <main class="page-shell">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="header">
+ <a class="wordmark" href="#about" aria-label="Neeral Bhalgat, home">neeral<span class="wordmark-dot">.</span></a>
+ <nav aria-label="Main navigation">
+  <a href="#research">Research</a><a href="#writing">Writing</a><a href="#experience">Experience</a><a href="#education">Education</a>
+  <a class="nav-cv" href="assets/Neeral_Bhalgat_CV.pdf" target="_blank" rel="noopener">CV</a>
+ </nav>
+</header>
+<main id="main">
+<section class="hero" id="about" aria-labelledby="name">
+ <div class="hero-main">
+  <p class="eyebrow">Personalized AI · UC Berkeley</p>
+  <h1 id="name">Neeral<br>Bhalgat<span class="name-dot">.</span></h1>
+  <p class="intro">AI that understands people.<br class="desktop-break"> And learns how to help.</p>
+  <p class="bio">I’m a computer science student at UC Berkeley, graduating in May 2027. I study <strong>personalization</strong> at the intersection of <strong>human-computer interaction</strong> and <strong>classical AI</strong>: how systems represent people, reason under uncertainty, and choose useful actions over time.</p>
+  <p class="bio">My research with <strong>Prof. Narges Norouzi</strong> connects student modeling with curriculum-aware planning. I’m also first author on a Genentech research poster on patient representations, and have worked on multimodal evaluation at Google.</p>
+  <div class="hero-links"><a class="button" href="assets/Neeral_Bhalgat_CV.pdf" target="_blank" rel="noopener">View my CV</a><a class="text-link" href="mailto:neerbhal@berkeley.edu">Get in touch</a></div>
+ </div>
+ <aside class="hero-aside" aria-label="Research focus">
+  <div class="research-mark" aria-hidden="true">
+   <svg viewBox="0 0 320 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#b9cac0"/></pattern></defs>
+    <rect x="0" y="0" width="320" height="280" fill="url(#grid)"/>
+    <path d="M55 200L115 145L195 170L265 70M55 200L70 70L115 145L175 55L265 70M115 145L265 70M195 170L270 220" stroke="#9eb9ab" stroke-width="1.5"/>
+    <path d="M55 200L115 145L195 170L265 70" stroke="#164c3c" stroke-width="2.5"/>
+    <circle cx="55" cy="200" r="10" fill="#164c3c"/><circle cx="115" cy="145" r="10" fill="#164c3c"/>
+    <circle cx="195" cy="170" r="10" fill="#164c3c"/><circle cx="265" cy="70" r="12" fill="#164c3c"/>
+    <circle cx="265" cy="70" r="21" stroke="#164c3c" stroke-opacity=".24"/>
+    <circle cx="70" cy="70" r="7" fill="#f5f8f5" stroke="#9eb9ab" stroke-width="1.5"/>
+    <circle cx="175" cy="55" r="7" fill="#f5f8f5" stroke="#9eb9ab" stroke-width="1.5"/>
+    <circle cx="270" cy="220" r="7" fill="#f5f8f5" stroke="#9eb9ab" stroke-width="1.5"/>
+   </svg>
+  </div>
+  <p class="aside-label">Questions I work on</p>
+  <p class="focus-line">What should an AI system remember about a person?</p>
+  <p class="focus-line">When should it help, ask, or let the person act independently?</p>
+  <p class="location">Based in Berkeley, California</p>
+ </aside>
+</section>
+<div class="affiliations" aria-label="Research and industry experience"><span class="affiliation-caption">Across research & engineering</span><div><span>UC Berkeley</span><span>Genentech</span><span>Google</span><span>YouTube</span></div></div>
 
-    <nav class="site-nav">
-      <a class="brand" href="#top">Neeral Bhalgat</a>
-      <div class="nav-links">
-        <a href="#part1">Part 1</a>
-        <a href="#part2">Part 2</a>
-        <a href="#part3">Part 3</a>
-      </div>
-    </nav>
+<section class="section" id="research" aria-labelledby="research-title">
+ <div class="section-heading"><div><p class="eyebrow">Research focus · Personalization</p><h2 id="research-title">Understanding people.<br>Planning useful interactions.</h2></div><p>I connect HCI’s questions about intent, feedback, and autonomy with classical AI’s tools for representation, inference, and planning.</p></div>
+ <div class="research-grid">
+  <article class="research-card"><div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19V5M4 19H21M8 15L12 10L16 12L21 5"/></svg></div><h3>User modeling</h3><p>What information about a person should a system retain? My work spans patient representations at Genentech and confidence-weighted student profiles in Askademia, with beliefs updated as new interaction evidence arrives.</p><p class="card-evidence"><strong>First author</strong><br><span>Genentech research poster · Patient representations</span></p></article>
+  <article class="research-card"><div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="5" cy="17" r="2"/><circle cx="12" cy="7" r="2"/><circle cx="20" cy="15" r="2"/><path d="M6 15L11 9M14 8L19 13"/></svg></div><h3>Planning under uncertainty</h3><p>How should a system act on an incomplete understanding of a user? I study curriculum knowledge graphs, partially observable Markov decision processes, and reinforcement learning for instruction that supports future learning.</p><p class="card-evidence"><strong>Co-first author</strong><br><span>Two AIED submissions · Curriculum-aware tutoring</span></p></article>
+  <article class="research-card"><div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8H16M8 12H12M8 16L10 18L16 12"/></svg></div><h3>Human-centered evaluation</h3><p>Does personalization actually help the person? In Askademia, human reviewers favored questions generated from student profiles over full interaction logs. At Google, I evaluated whether generated images met users’ object-count requirements.</p><p class="card-evidence"><strong>6,000+</strong> Berkeley students<br><span>Use the Askademia tutoring platform</span></p></article>
+ </div>
+ <div class="research-thesis"><p class="eyebrow">The connecting question</p><p>How can AI maintain an evolving understanding of a person and use it to support their goals, learning, and independence?</p></div>
+</section>
 
-    <header class="hero" id="top">
-      <p class="eyebrow">UC Berkeley · CS180 · Fall 2026</p>
-      <h1>Project 0</h1>
-      <p class="subtitle">Becoming Friends with Your Camera</p>
-      <p class="lede">
-        Exploring how camera position and focal length change perspective,
-        apparent depth, and the relationship between a subject and its background.
-      </p>
-    </header>
+<section class="section" id="writing" aria-labelledby="writing-title">
+ <div class="section-heading"><div><p class="eyebrow">Selected research</p><h2 id="writing-title">Manuscripts &amp; posters.</h2></div><p>First-author work on patient representations, shared-first-author work on personalized tutoring, and related AI systems research. Manuscripts below are unpublished.</p></div>
+ <p class="contribution-note"><span aria-hidden="true">*</span> Equal contribution and shared first authorship.</p>
+ <div class="paper-list">
+  <article class="paper featured-paper"><div class="paper-year">2024</div><div class="paper-body"><span class="paper-status">First author · Genentech research poster</span><h3><a href="assets/papers/genentech-patient-representations.pdf" target="_blank" rel="noopener">Generating an effective representation for electronic health record data using Language Model</a></h3><p class="authors"><strong>Neeral Bhalgat</strong>, Kevin Jong-Hyun Lee, Michael Wu, Chloe Kim</p><p class="paper-summary">Learning patient representations from longitudinal health records and evaluating their usefulness across clinical prediction benchmarks.</p></div><a class="paper-link" href="assets/papers/genentech-patient-representations.pdf" target="_blank" rel="noopener" aria-label="Read first-author Genentech research poster">Poster</a></article>
+  <article class="paper"><div class="paper-year">2026</div><div class="paper-body"><span class="paper-status">Submitted to AIED</span><h3><a href="assets/papers/reinforcement-learning-beyond-immediate-reward.pdf" target="_blank" rel="noopener">Reinforcement Learning Beyond Immediate Reward in Intelligent Tutoring</a></h3><p class="authors">Ozan Bayiz*, <strong>Neeral Bhalgat*</strong>, Narges Norouzi</p><p class="paper-summary">Personalization as sequential decision-making: using curriculum-aware POMDP and reinforcement-learning formulations to support downstream learning readiness.</p></div><a class="paper-link" href="assets/papers/reinforcement-learning-beyond-immediate-reward.pdf" target="_blank" rel="noopener" aria-label="Read Reinforcement Learning Beyond Immediate Reward manuscript">Manuscript</a></article>
+  <article class="paper"><div class="paper-year">2026</div><div class="paper-body"><span class="paper-status">Submitted to AIED</span><h3><a href="assets/papers/curricular-consistency.pdf" target="_blank" rel="noopener">Curricular Consistency in Intelligent Tutoring</a></h3><p class="authors">Ozan Bayiz*, <strong>Neeral Bhalgat*</strong>, Narges Norouzi</p><p class="paper-summary">Personalizing explanations to a student’s trajectory through a curriculum dependency graph, connecting instructional choices with preparation for future learning.</p></div><a class="paper-link" href="assets/papers/curricular-consistency.pdf" target="_blank" rel="noopener" aria-label="Read Curricular Consistency manuscript">Manuscript</a></article>
+  <article class="paper"><div class="paper-year">2026</div><div class="paper-body"><span class="paper-status neutral">Research manuscript</span><h3><a href="assets/papers/constrained-recursive-map-reduce.pdf" target="_blank" rel="noopener">Constrained Recursive Map-Reduce for Long-Context Aggregation</a></h3><p class="authors"><strong>Neeral Bhalgat</strong>, Socrates Osorio, David Martinez</p><p class="paper-summary">A code-orchestrated pipeline with strict JSON validation, localized repair, reusable caching, and deterministic aggregation.</p></div><a class="paper-link" href="assets/papers/constrained-recursive-map-reduce.pdf" target="_blank" rel="noopener" aria-label="Read Constrained Recursive Map-Reduce manuscript">Manuscript</a></article>
+  <article class="paper"><div class="paper-year">2026</div><div class="paper-body"><span class="paper-status neutral">Research manuscript</span><h3><a href="assets/papers/aipolicybench.pdf" target="_blank" rel="noopener">AIPolicyBench: Evaluating Factuality and Abstention in AI Policy Research Agents</a></h3><p class="authors"><strong>Neeral Bhalgat</strong>, Isabelle Qian, Runyuan He, Ali Siddiqui</p><p class="paper-summary">A factual QA benchmark with 300 reference questions, studying the accuracy–abstention trade-off in policy research agents.</p></div><a class="paper-link" href="assets/papers/aipolicybench.pdf" target="_blank" rel="noopener" aria-label="Read AIPolicyBench manuscript">Manuscript</a></article>
+  <article class="paper"><div class="paper-year">2026</div><div class="paper-body"><span class="paper-status neutral">Research manuscript</span><h3><a href="assets/papers/offline-rl-intelligent-tutoring.pdf" target="_blank" rel="noopener">Foundations for Pedagogically-Grounded Offline-RL Intelligent Tutoring</a></h3><p class="authors">Ozan Bayiz, <strong>Neeral Bhalgat</strong>, Narges Norouzi</p><p class="paper-summary">Studying pedagogical reward design and offline policy evaluation with Decision Transformers and knowledge tracing.</p></div><a class="paper-link" href="assets/papers/offline-rl-intelligent-tutoring.pdf" target="_blank" rel="noopener" aria-label="Read Foundations for Offline-RL Tutoring manuscript">Manuscript</a></article>
+ </div>
+</section>
 
-    <section class="section" id="part1">
-      <div class="section-header">
-        <div class="section-kicker">Part 1</div>
-        <div>
-          <h2>Selfie: The Wrong Way vs. The Right Way</h2>
-          <p>
-            The first image was taken very close to the face. For the second image,
-            I stepped several feet back and zoomed in so the face remained roughly
-            the same size in the frame.
-          </p>
-        </div>
-      </div>
+<section class="section" id="experience" aria-labelledby="experience-title">
+ <div class="section-heading"><div><p class="eyebrow">Research & industry</p><h2 id="experience-title">Ideas, built and tested.</h2></div><p>From individual representations to adaptive interactions, supported by research and engineering at scale.</p></div>
+ <div class="experience-list">
+  <article class="experience"><div class="experience-org"><h3>Genentech</h3><span>Aug 2024 – Jan 2025</span></div><div><p class="role">Research Intern · First-author research poster</p><p>Fine-tuned clinical language models to generate 6,700+ patient embeddings and evaluated clusters on 15 clinical benchmarks. Reduced runtime by 20% through embedding caching.</p><a class="inline-link" href="assets/papers/genentech-patient-representations.pdf" target="_blank" rel="noopener">Research poster</a></div></article>
+  <article class="experience"><div class="experience-org"><h3>Google</h3><span>Jun – Aug 2026</span></div><div><p class="role">Research Intern · Gemini Multimodal Evaluation</p><p>Developed zero-shot object-counting methods, evaluated roughly 20 approaches, and unified 12 model implementations. Authored an internal research manuscript and presented findings to approximately 200 Google Workspace attendees.</p></div></article>
+  <article class="experience"><div class="experience-org"><h3>UC Berkeley</h3><span>2026</span></div><div><p class="role">Undergraduate Researcher · Intelligent Tutoring</p><p>Working with <strong>Prof. Narges Norouzi</strong> on personalization through student modeling and curriculum-aware planning. Developed confidence-weighted profiles and personalized diagnostic questions for Askademia, using human feedback to refine how the system recognizes uncertainty. Reduced question generation from seven LLM calls to one.</p></div></article>
+  <article class="experience"><div class="experience-org"><h3>YouTube</h3><span>May – Aug 2025</span></div><div><p class="role">Software Engineering Intern · Personalization Infrastructure</p><p>Built a searchable catalog of approximately 400,000 records, reducing page-load latency by 96% and supporting debugging and profiling across 40+ engineering teams.</p></div></article>
+  <article class="experience"><div class="experience-org"><h3>DoorDash</h3><span>Jan – May 2025</span></div><div><p class="role">Machine Learning Engineer · Contract</p><p>Built language-model-based consumer profiles from ordering patterns and dietary preferences for personalized restaurant recommendations. Identified four personalization signals from 100M+ historical orders and improved profile descriptiveness and accuracy by 5%.</p></div></article>
+  <article class="experience"><div class="experience-org"><h3>Amazon</h3><span>Sep 2024 – May 2025</span></div><div><p class="role">Machine Learning Engineer · Contract</p><p>Optimized ingestion for 100M+ dataset samples, achieving 3.2× faster loading. Improved Spark resource utilization and query throughput, with contributions to Apache Iceberg.</p></div></article>
 
-      <div class="comparison-grid">
-        <figure class="comparison-card">
-          <img src="./media/part1_close.jpg"
-               alt="Close-up portrait showing perspective distortion">
-          <figcaption>
-            <strong>Close up — distorted selfie</strong>
-            <span>Short camera-to-subject distance.</span>
-          </figcaption>
-        </figure>
+ </div>
+</section>
 
-        <figure class="comparison-card">
-          <img src="./media/part1_far_zoomed.jpg"
-               alt="Portrait taken from farther away while zoomed in">
-          <figcaption>
-            <strong>Farther away + zoomed in</strong>
-            <span>Longer camera-to-subject distance with similar face size.</span>
-          </figcaption>
-        </figure>
-      </div>
-
-      <div class="intuition">
-        <h3>Intuition</h3>
-        <p>
-          This surprised me a little because the zoom is not really what changes the
-          face shape. In the close-up photo, the camera is so near my face that my
-          nose is much closer to the lens than the rest of my face, so it gets
-          exaggerated. When I backed up, those distance differences mattered less,
-          and zooming in mostly just made my face fill the frame again.
-        </p>
-      </div>
-    </section>
-
-    <section class="section" id="part2">
-      <div class="section-header">
-        <div class="section-kicker">Part 2</div>
-        <div>
-          <h2>Architectural Perspective Compression</h2>
-          <p>
-            I first photographed the building from farther away while zooming in,
-            then moved closer and used a wider field of view while keeping the
-            building at approximately the same scale in the frame.
-          </p>
-        </div>
-      </div>
-
-      <div class="comparison-grid">
-        <figure class="comparison-card">
-          <img src="./media/part2_far_zoomed.jpg"
-               alt="Building photographed from farther away while zoomed in">
-          <figcaption>
-            <strong>Farther away + zoomed in</strong>
-            <span>The building appears flatter and more compressed in depth.</span>
-          </figcaption>
-        </figure>
-
-        <figure class="comparison-card">
-          <img src="./media/part2_close_wide.jpg"
-               alt="Building photographed from closer up with a wider field of view">
-          <figcaption>
-            <strong>Closer + wider view</strong>
-            <span>Depth and perspective differences become more pronounced.</span>
-          </figcaption>
-        </figure>
-      </div>
-
-      <div class="intuition">
-        <h3>Intuition</h3>
-        <p>
-          The far-away zoomed photo makes the front of the building feel flatter,
-          almost like the different parts of the scene are stacked closer together.
-          When I moved closer and used a wider view, the building felt deeper and
-          more dramatic because nearby parts of the scene became much closer to the
-          camera than the parts farther back.
-        </p>
-      </div>
-    </section>
-
-    <section class="section" id="part3">
-      <div class="section-header">
-        <div class="section-kicker">Part 3</div>
-        <div>
-          <h2>The Dolly Zoom</h2>
-          <p>
-            I moved the camera backward while zooming in, taking seven still images
-            while keeping the wooden bird approximately the same size in frame.
-          </p>
-        </div>
-      </div>
-
-      <div class="media-card">
-        <img src="./media/dolly_zoom.gif"
-             alt="Animated dolly zoom of a wooden bird on a table">
-        <p class="caption">
-          Seven still photographs aligned and cropped into a smoothly looping animation.
-        </p>
-      </div>
-
-      <div class="intuition">
-        <h3>Intuition</h3>
-        <p>
-          For the dolly zoom, I tried to keep the wooden bird about the same size
-          while stepping backward and zooming in. The bird stays fairly steady, but
-          the space around it changes because the camera position is changing. The
-          background starts to feel flatter as I move farther away, which is what
-          creates the strange stretching/compressing effect.
-        </p>
-      </div>
-    </section>
-
-    <footer>
-      Neeral Bhalgat · UC Berkeley CS180 · Project 0
-    </footer>
-  </main>
+<section class="section education-section" id="education" aria-labelledby="education-title">
+ <div class="education-main"><p class="eyebrow">Education</p><h2 id="education-title">University of<br>California, Berkeley</h2><p class="degree">B.A. in Computer Science <span>Expected May 2027</span></p><div class="gpa-grid"><div><strong>3.81<span>/4.00</span></strong><p>Cumulative GPA</p></div><div><strong>3.91<span>/4.00</span></strong><p>Upper-division GPA</p></div><div><strong>4.00<span>/4.00</span></strong><p>Graduate GPA</p></div></div></div>
+ <div class="education-detail"><h3>Selected coursework</h3><p>Machine Learning · Advanced NLP · Deep Learning · Computer Vision · Optimization · Efficient Algorithms · Artificial Intelligence · AI for Education · Data Science for Social Good</p><h3>Technical toolkit</h3><p>Python, C++, SQL, Java, Scala, JavaScript, TypeScript. PyTorch, TensorFlow, scikit-learn, Apache Spark, AWS, and Git.</p><h3>Outside the classroom</h3><p>Winner of 32 hackathon competitions, including Merced Hacks VII and Best Use of Google Cloud at Princeton Hacks. Selected for Pinnacle Hackathon.</p></div>
+</section>
+<section class="contact" id="contact" aria-labelledby="contact-title"><div><p class="eyebrow">Contact</p><h2 id="contact-title">Let’s connect.</h2><p>I’m happy to discuss personalization, human-AI interaction,<br class="desktop-break"> user modeling, and planning under uncertainty.</p></div><div class="contact-links"><a class="contact-email" href="mailto:neerbhal@berkeley.edu">neerbhal@berkeley.edu</a><div><a href="https://www.linkedin.com/in/neeralbhalgat/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/NeeralBhalgat" target="_blank" rel="noopener">GitHub</a><a href="assets/Neeral_Bhalgat_CV.pdf" target="_blank" rel="noopener">Curriculum vitae</a></div></div></section>
+</main>
+<footer><span>© <span id="year">2026</span> Neeral Bhalgat</span><span>Berkeley, California</span><a href="#about">Back to top</a></footer>
 </body>
 </html>
